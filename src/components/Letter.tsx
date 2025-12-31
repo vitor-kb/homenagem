@@ -33,6 +33,9 @@ Feliz Ano Novo, minha docinho de molango 🍓❤️
 Você é a minha momozinho momo, momo docinho, docinho momo, minha pitelzinha, minha chelosinha, minha vida toda.
 
 Eu te amo, hoje e sempre ❤️
+
+Do seu nenê fofo,
+Vitor.
 `
 
   const typedText = useTypewriter(text, isVisible, 85)
