@@ -14,7 +14,7 @@ export const timeline: Moment[] = [
     photo: '/photos/timeline/1.jpg'
   },
   {
-    date: 'Agosto 2024',
+    date: '25 de Agosto 2024',
     title: 'Nosso primeiro musical juntos: Querido Evan',
     description: 'Fomos assistir um musical muito especial pra mim e você se emocionou junto comigo em vários momentos, foi incrível compartilhar aquilo com você.',
     photo: '/photos/timeline/2.jpg'
