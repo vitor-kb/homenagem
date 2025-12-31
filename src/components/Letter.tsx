@@ -8,7 +8,7 @@ export default function Letter() {
   const text = `
 Querida Bia,
 
-Esse último ano com você, se tornou algo extremamente único e precioso pra mim
+Esse último ano com você, se tornou alguém extremamente única e preciosa pra mim
 onde cada momento ao seu lado me trazia um sentimento de saudade cada vez maior,
 onde eu não queria deixar você longe de mim nem por um segundo. A mulher
 mais linda, chelosa, carinhosa, cremosa, saborosa e perfeita que eu poderia ter
@@ -38,7 +38,7 @@ Do seu nenê fofo,
 Vitor.
 `
 
-  const typedText = useTypewriter(text, isVisible, 85)
+  const typedText = useTypewriter(text, isVisible, 60)
 
   return (
     <AnimatedSection>
