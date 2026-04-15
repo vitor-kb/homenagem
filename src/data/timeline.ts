@@ -106,7 +106,7 @@ export const timeline: Moment[] = [
   {
     date: '12 de Outubro 2025',
     title: 'Casamento da Nessa',
-    description: 'Por fim e com certeza não menos importante, esse dia foi o dia que só me fez pensar em uma coisa, a certeza de que vou casar com você em breve, pois eu queria tanto que vc pegasse o buquê, que você pegou e eu fiquei tão feliz, eu quero mesmo casar com você e ser seu marido, eu sei que você é a pessoa certa pra mim e a mulher da minha vida e futura mãe de um dois nenéns hihi 🥰',
+    description: 'Por fim e com certeza não menos importante, esse dia foi o dia que só me fez pensar em uma coisa, a certeza de que vou casar com você em breve, eu queria tanto que você conseguisse pegar o buquê, você pegou e eu fiquei tão feliz, eu quero mesmo casar com você e ser seu marido, eu sei que você é a pessoa certa pra mim e a mulher da minha vida e futura mãe de um ou dois nenéns hihi 🥰',
     photo: '/photos/timeline/casamento-nessa.jpg'
   },
   {
